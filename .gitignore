@@ -1,0 +1,26 @@
+# Binários NÃO entram no histórico do Git — use os assets das GitHub Releases.
+*.exe
+*.msi
+*.msix
+*.appx
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.dmg
+*.pkg
+*.deb
+*.rpm
+*.mar
+
+# Ambiente e credenciais
+.env
+.env.*
+*.pfx
+*.p12
+*.key
+*.pem
+
+# Sistema
+.DS_Store
+*.log
